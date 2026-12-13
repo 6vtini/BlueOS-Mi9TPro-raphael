@@ -1,0 +1,18 @@
+[
+  {
+    "datetime": 1797187069,
+    "type": "UNOFFICIAL",
+    "version": "1.0.1",
+    "files": [
+      {
+        "filename": "BlueOS-1.0.1-raphael-20261213.zip",
+        "url": "https://github.com/6vtini/BlueOS-Mi9TPro-raphael/releases/download/v1.0.1-20261213/BlueOS-1.0.1-raphael-20261213.zip",
+        "size": 1857179783,
+        "sha256": "2452b93571eb8c41945803802e0d5ce70735e86e37b2afa3bf14f87efab06f1e",
+        "os_sdk_level": 37,
+        "os_patch_level": "2026-10-01",
+        "ota_property_files": "metadata:69:341,metadata.pb:478:234"
+      }
+    ]
+  }
+]
